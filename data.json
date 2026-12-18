@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-02T19:44:11.489Z",
+  "generatedAt": "2026-12-18T09:59:17.245Z",
   "settings": {
     "title": "משימות מתמטיקה",
     "subtitle": "כל המשימות והתרגולים במקום אחד",
@@ -87,10 +87,10 @@
       "tag": "חזרה",
       "publishedAt": "2026-10-26T10:00:00.000Z",
       "dueDate": "",
-      "status": "active",
+      "status": "archived",
       "pinned": false,
       "createdAt": "2026-10-26T05:58:17.795Z",
-      "archivedAt": "",
+      "archivedAt": "2026-11-06T13:36:09.444Z",
       "important": true
     },
     {
@@ -102,10 +102,10 @@
       "tag": "",
       "publishedAt": "2026-11-02T10:00:00.000Z",
       "dueDate": "",
-      "status": "active",
+      "status": "archived",
       "pinned": false,
       "createdAt": "2026-11-02T19:44:06.329Z",
-      "archivedAt": "",
+      "archivedAt": "2026-12-15T10:30:33.050Z",
       "important": false
     },
     {
@@ -117,9 +117,39 @@
       "tag": "",
       "publishedAt": "2026-11-02T10:00:00.000Z",
       "dueDate": "",
-      "status": "active",
+      "status": "archived",
       "pinned": false,
       "createdAt": "2026-11-02T19:44:08.005Z",
+      "archivedAt": "2026-12-15T10:30:33.050Z",
+      "important": false
+    },
+    {
+      "id": "8ae2cfaf-a6a5-4f43-95c9-30d6b8fe1756",
+      "title": "הקינוח המנצח",
+      "url": "https://moodlemoe.lms.education.gov.il/mod/quiz/view.php?id=484052",
+      "description": "",
+      "class": "ז׳",
+      "tag": "",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "dueDate": "2026-12-20T10:00:00.000Z",
+      "status": "active",
+      "pinned": false,
+      "createdAt": "2026-12-15T10:31:52.794Z",
+      "archivedAt": "",
+      "important": true
+    },
+    {
+      "id": "e65a0a20-f7a7-4448-9baf-e3f54e52bda1",
+      "title": "הקינוח המנצח",
+      "url": "https://moodlemoe.lms.education.gov.il/mod/quiz/view.php?id=484052",
+      "description": "",
+      "class": "ז׳",
+      "tag": "",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "dueDate": "",
+      "status": "active",
+      "pinned": false,
+      "createdAt": "2026-12-18T09:38:16.818Z",
       "archivedAt": "",
       "important": false
     }

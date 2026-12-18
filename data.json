@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T09:59:17.245Z",
+  "generatedAt": "2026-12-18T09:59:32.574Z",
   "settings": {
     "title": "משימות מתמטיקה",
     "subtitle": "כל המשימות והתרגולים במקום אחד",
@@ -137,21 +137,6 @@
       "createdAt": "2026-12-15T10:31:52.794Z",
       "archivedAt": "",
       "important": true
-    },
-    {
-      "id": "e65a0a20-f7a7-4448-9baf-e3f54e52bda1",
-      "title": "הקינוח המנצח",
-      "url": "https://moodlemoe.lms.education.gov.il/mod/quiz/view.php?id=484052",
-      "description": "",
-      "class": "ז׳",
-      "tag": "",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "dueDate": "",
-      "status": "active",
-      "pinned": false,
-      "createdAt": "2026-12-18T09:38:16.818Z",
-      "archivedAt": "",
-      "important": false
     }
   ]
 }
